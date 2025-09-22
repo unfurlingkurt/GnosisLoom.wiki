@@ -1,8 +1,8 @@
 # First-Principles Derivation of the Master Equation
 
 **Tags**: `variational-principle` `lagrangian` `field-theory` `euler-lagrange`
-**Previous**: [Aramis Field Substrate](02-Aramis-Field-Substrate.md)
-**Next**: [Recovery of Known Theories](04-Recovery-Known-Theories.md)
+**Previous**: [Aramis Field Substrate](02-Aramis-Field-Substrate)
+**Next**: [Recovery of Known Theories](04-Recovery-Known-Theories)
 
 ---
 
@@ -64,7 +64,7 @@ In Minkowski coordinates (g_{μν} = η_{μν}):
 \partial_\mu\partial^\mu \Phi + \partial_\Phi V + \alpha\,\partial_\Phi\left[\frac{1}{2}\Omega(\Phi)^2\right] = 0
 ```
 
-This reduces to the evolution equation derived in [Aramis Field Substrate](02-Aramis-Field-Substrate.md).
+This reduces to the evolution equation derived in [Aramis Field Substrate](02-Aramis-Field-Substrate).
 
 ---
 
@@ -333,9 +333,9 @@ def benchmark_dispersion():
 ---
 
 **See Also**:
-- [Kurtonian Master Equation](01-Kurtonian-Master-Equation.md) - Overview and mathematical framework
-- [Recovery of Known Theories](04-Recovery-Known-Theories.md) - How GR and QM emerge as limits
-- [Quantization Mechanisms](05-Quantization-Resonance.md) - Discrete spectra from boundary conditions
+- [Kurtonian Master Equation](01-Kurtonian-Master-Equation) - Overview and mathematical framework
+- [Recovery of Known Theories](04-Recovery-Known-Theories) - How GR and QM emerge as limits
+- [Quantization Mechanisms](05-Quantization-Resonance) - Discrete spectra from boundary conditions
 
 **Mathematical Level**: Graduate-level field theory
 **Prerequisites**: Lagrangian mechanics, complex analysis, tensor calculus
