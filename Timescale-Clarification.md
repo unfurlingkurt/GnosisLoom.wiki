@@ -170,8 +170,8 @@ dt = phi_ratios['medium'] * dt_base  # dimensionless
 ## 6. References
 
 **Core Framework**: See [LoomCore Temporal Domains](../tools/temporal_domains.py)
-**Field Evolution**: [Aramis Field Substrate](02-Aramis-Field-Substrate)
-**Mathematical Foundation**: [First-Principles Derivation](03-First-Principles-Derivation)
+**Field Evolution**: [Aramis Field Substrate](02-Aramis-Field-Substrate.md)
+**Mathematical Foundation**: [First-Principles Derivation](03-First-Principles-Derivation.md)
 
 ---
 

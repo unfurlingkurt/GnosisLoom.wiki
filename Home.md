@@ -7,46 +7,46 @@
 ## Navigation
 
 ### 🔬 **Core Theory** [`field-theory`]
-1. **[The Kurtonian Master Equation](01-Kurtonian-Master-Equation)** [`mathematics` `foundations`]
+1. **[The Kurtonian Master Equation](01-Kurtonian-Master-Equation.md)** [`mathematics` `foundations`]
    - Unified Lagrangian framework containing GR + SM + AFT
    - Master field equation and resonance tensor law
    - Recovery of known physics as limiting cases
 
-2. **[The Aramis Field Substrate](02-Aramis-Field-Substrate)** [`substrate` `emergent-geometry` `numerical-methods`]
+2. **[The Aramis Field Substrate](02-Aramis-Field-Substrate.md)** [`substrate` `emergent-geometry` `numerical-methods`]
    - Field variable definitions and multi-domain evolution
    - Emergent distance from phase relationships
    - Implementation algorithms and numerical stability
 
-3. **[First-Principles Derivation](03-First-Principles-Derivation)** [`variational-principle` `lagrangian` `euler-lagrange`]
+3. **[First-Principles Derivation](03-First-Principles-Derivation.md)** [`variational-principle` `lagrangian` `euler-lagrange`]
    - Action principle and Euler-Lagrange equations
    - Symbolic derivation with SymPy verification
    - Energy-momentum tensor and conservation laws
 
 ### 🧮 **Mathematical Framework** [`mathematics`]
-4. **[Recovery of Known Theories](04-Recovery-Known-Theories)** [`general-relativity` `quantum-mechanics` `limits`]
+4. **[Recovery of Known Theories](04-Recovery-Known-Theories.md)** [`general-relativity` `quantum-mechanics` `limits`]
    - GR as macroscopic equilibrium limit
    - QM as localized standing wave solutions
    - Explicit mathematical reductions and parameter mappings
 
-5. **[Quantization via Resonance Conditions](05-Quantization-Resonance)** [`quantization` `boundary-conditions` `eigenvalue-problems`]
+5. **[Quantization via Resonance Conditions](05-Quantization-Resonance.md)** [`quantization` `boundary-conditions` `eigenvalue-problems`]
    - Discrete spectra from boundary/resonance conditions
    - Worked examples: hydrogen, harmonic oscillator, cavity modes
    - Sturm-Liouville formalism and mode stability
 
-6. **[Spiral Dynamics and Singularity Avoidance](06-Spiral-Dynamics)** [`vorticity` `singularities` `topological-defects`]
+6. **[Spiral Dynamics and Singularity Avoidance](06-Spiral-Dynamics.md)** [`vorticity` `singularities` `topological-defects`]
    - Vorticity term mechanism preventing mathematical singularities
    - Energy redistribution through spiral circulation
    - Quantized circulation and topological stability
 
 ### 🔬 **Experimental Framework** [`experimental`]
-7. **[Testable Predictions & Falsification](07-Testable-Predictions)** [`predictions` `experimental` `falsification`]
+7. **[Testable Predictions & Falsification](07-Testable-Predictions.md)** [`predictions` `experimental` `falsification`]
    - Gravitational wave amplitude/phase corrections
    - Collider resonance signatures and selection rules
    - Cosmological parameter modifications
    - Laboratory analog systems
 
 ### 📚 **Reference Materials** [`reference`]
-- **[Timescale Systems Clarification](Timescale-Clarification)** [`timescales` `phi-scaling` `reference`]
+- **[Timescale Systems Clarification](Timescale-Clarification.md)** [`timescales` `phi-scaling` `reference`]
   - φ-based scaling (primary mathematical system)
   - Second-based examples (illustrative only)
   - Usage guidelines and implementation standards
@@ -91,37 +91,37 @@ S_{\text{AFT}} = \int d^4x \, \sqrt{-g}\, \big[ \mathcal{L}_{GR} + \mathcal{L}_{
 ### 🔗 **Cross-References**
 
 **Fundamental Concepts**:
-- **Emergent Distance**: [Article 2](02-Aramis-Field-Substrate#3-emergent-distance), [Article 3](03-First-Principles-Derivation#32-vorticity-term-expansion)
-- **Vorticity Term**: [Article 1](01-Kurtonian-Master-Equation#4-kurtonian-master-equation), [Article 6](06-Spiral-Dynamics)
-- **7-Step Recursion**: [Article 2](02-Aramis-Field-Substrate#22-discrete-7-step-iterator), [Article 6](06-Spiral-Dynamics#convergence)
+- **Emergent Distance**: [Article 2](02-Aramis-Field-Substrate.md#3-emergent-distance), [Article 3](03-First-Principles-Derivation.md#32-vorticity-term-expansion)
+- **Vorticity Term**: [Article 1](01-Kurtonian-Master-Equation.md#4-kurtonian-master-equation), [Article 6](06-Spiral-Dynamics.md)
+- **7-Step Recursion**: [Article 2](02-Aramis-Field-Substrate.md#22-discrete-7-step-iterator), [Article 6](06-Spiral-Dynamics.md#convergence)
 
 **Limit Recovery**:
-- **General Relativity**: [Article 1](01-Kurtonian-Master-Equation#5-recovery-of-known-theories), [Article 4](04-Recovery-Known-Theories#1-gr-limit)
-- **Quantum Mechanics**: [Article 1](01-Kurtonian-Master-Equation#5-recovery-of-known-theories), [Article 4](04-Recovery-Known-Theories#2-qm-limit)
+- **General Relativity**: [Article 1](01-Kurtonian-Master-Equation.md#5-recovery-of-known-theories), [Article 4](04-Recovery-Known-Theories.md#1-gr-limit)
+- **Quantum Mechanics**: [Article 1](01-Kurtonian-Master-Equation.md#5-recovery-of-known-theories), [Article 4](04-Recovery-Known-Theories.md#2-qm-limit)
 
 **Implementation**:
-- **Numerical Methods**: [Article 2](02-Aramis-Field-Substrate#4-numerical-implementation)
-- **Symbolic Verification**: [Article 3](03-First-Principles-Derivation#4-symbolic-derivation-framework)
-- **Experimental Protocols**: [Article 7](07-Testable-Predictions)
+- **Numerical Methods**: [Article 2](02-Aramis-Field-Substrate.md#4-numerical-implementation)
+- **Symbolic Verification**: [Article 3](03-First-Principles-Derivation.md#4-symbolic-derivation-framework)
+- **Experimental Protocols**: [Article 7](07-Testable-Predictions.md)
 
 ---
 
 ## Getting Started
 
 ### For Theorists
-1. Begin with [Kurtonian Master Equation](01-Kurtonian-Master-Equation) for overall framework
-2. Study [First-Principles Derivation](03-First-Principles-Derivation) for mathematical rigor
-3. Examine [Recovery of Known Theories](04-Recovery-Known-Theories) for connection to established physics
+1. Begin with [Kurtonian Master Equation](01-Kurtonian-Master-Equation.md) for overall framework
+2. Study [First-Principles Derivation](03-First-Principles-Derivation.md) for mathematical rigor
+3. Examine [Recovery of Known Theories](04-Recovery-Known-Theories.md) for connection to established physics
 
 ### For Experimentalists
-1. Review [Testable Predictions](07-Testable-Predictions) for experimental signatures
-2. Check [Quantization Mechanisms](05-Quantization-Resonance) for observable discrete spectra
-3. Consider [Spiral Dynamics](06-Spiral-Dynamics) for novel phenomena predictions
+1. Review [Testable Predictions](07-Testable-Predictions.md) for experimental signatures
+2. Check [Quantization Mechanisms](05-Quantization-Resonance.md) for observable discrete spectra
+3. Consider [Spiral Dynamics](06-Spiral-Dynamics.md) for novel phenomena predictions
 
 ### For Computational Physicists
-1. Start with [Aramis Field Substrate](02-Aramis-Field-Substrate) for implementation details
-2. Use [First-Principles Derivation](03-First-Principles-Derivation) for verification frameworks
-3. Apply [Spiral Dynamics](06-Spiral-Dynamics) for advanced stability analysis
+1. Start with [Aramis Field Substrate](02-Aramis-Field-Substrate.md) for implementation details
+2. Use [First-Principles Derivation](03-First-Principles-Derivation.md) for verification frameworks
+3. Apply [Spiral Dynamics](06-Spiral-Dynamics.md) for advanced stability analysis
 
 ---
 

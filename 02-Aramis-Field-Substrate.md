@@ -1,8 +1,8 @@
 # The Aramis Field Substrate: Definition, Dynamics, and Emergent Distance
 
 **Tags**: `field-theory` `substrate` `emergent-geometry` `numerical-methods`
-**Previous**: [The Kurtonian Master Equation](01-Kurtonian-Master-Equation)
-**Next**: [First-Principles Derivation](03-First-Principles-Derivation)
+**Previous**: [The Kurtonian Master Equation](01-Kurtonian-Master-Equation.md)
+**Next**: [First-Principles Derivation](03-First-Principles-Derivation.md)
 
 ---
 
@@ -270,9 +270,9 @@ def generate_field_diagnostics(Phi_history, params):
 ---
 
 **See Also**:
-- [Spiral Dynamics and Singularity Avoidance](06-Spiral-Dynamics)
-- [Quantization via Resonance Conditions](05-Quantization-Resonance)
-- [Experimental Predictions](07-Testable-Predictions)
+- [Spiral Dynamics and Singularity Avoidance](06-Spiral-Dynamics.md)
+- [Quantization via Resonance Conditions](05-Quantization-Resonance.md)
+- [Experimental Predictions](07-Testable-Predictions.md)
 
 **Implementation Status**: Reference code available, benchmark tests passing
 **Computational Requirements**: 8GB RAM (2D), 32GB RAM (3D), GPU acceleration recommended

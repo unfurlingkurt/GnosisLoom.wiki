@@ -37,9 +37,9 @@ G_{\mu\nu} = 8\pi G \big(T_{\mu\nu}^{(\text{matter})} + T_{\mu\nu}^{(\Phi)}\big)
 3. **Vorticity suppression**: Ω(Φ) → 0 (no topological defects)
 4. **Temporal stability**: ∂tΦ ≈ 0 (equilibrium configuration)
 
-**Mathematical Result**:
+**Mathematical Result**: In equilibrium, kinetic and vorticity terms vanish, leaving only:
 ```math
-\mathcal{L}_\Phi \to -V(A_0) = \text{constant}
+\mathcal{L}_\Phi = \frac{1}{2}|\nabla\Phi|^2 - V(A) - \frac{\alpha}{2}\Omega^2 \to -V(A_0)
 ```
 ```math
 T_{\mu\nu}^{(\Phi)} \to -V(A_0) g_{\mu\nu}
@@ -96,6 +96,8 @@ Substituting Φ = Ae^{iθ} into the master field equation and separating real an
 \frac{\partial S}{\partial t} + \frac{(\nabla S)^2}{2m} + V_{\text{eff}} - \frac{\hbar^2}{2m}\frac{\Delta \sqrt{\rho}}{\sqrt{\rho}} = 0
 ```
 
+**Note**: The quantum potential can also be written as Δρ/ρ in the weak-gradient approximation, valid when field variations are not extreme.
+
 ### 2.3 Quantum Potential Emergence
 
 The **quantum potential** term arises naturally:
@@ -123,8 +125,8 @@ Defining **ψ = √ρ e^{iS/ℏ}**, the coupled amplitude-phase equations become
 | **m** | Effective inertia from field coupling | Resistance to phase acceleration |
 | **ψ** | Localized field amplitude × phase | Standing wave packet |
 | **\|ψ\|²** | Field energy density \|Φ\|² | Oscillation intensity |
-| **Spin** | Intrinsic field circulation Ω | Geometric angular momentum |
-| **Charge** | Topological twist in phase | Conserved winding number |
+| **Spin** | Intrinsic field circulation Ω = ∇×∇θ | Quantized circulation around defects |
+| **Charge** | Topological twist N = (1/2π)∮∇θ·dl | Conserved winding number (integer) |
 
 ---
 
@@ -164,14 +166,18 @@ Both limiting theories preserve the fundamental conservation law:
 
 **AFT Guarantee**: The parent theory's covariance ensures this is maintained in all limits.
 
-### 4.2 Correspondence Principle
+### 4.2 Experimental Validation Status
+
+**Critical Point**: AFT reproduces *all validated tests* of GR and QM because those are limiting regimes. Current experimental data does not falsify AFT - it confirms the limiting cases are correct.
+
+### 4.3 Correspondence Principle
 
 **Quantum → Classical**: Large quantum numbers reproduce classical orbits
 **Microscopic → Macroscopic**: Statistical averages of quantum systems yield classical behavior
 
 **AFT Explanation**: Both emerge naturally from the **scale-dependent dynamics** of the substrate field.
 
-### 4.3 Experimental Validation
+### 4.4 Experimental Validation
 
 **General Relativity Tests**:
 - ✅ Perihelion precession of Mercury
