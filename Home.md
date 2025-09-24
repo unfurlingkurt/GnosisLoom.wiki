@@ -1,159 +1,235 @@
-# Aramis Field Science Wiki
+# GnosisLoom: Harmonic Resonance Encyclopedia
 
-**A comprehensive reference for Aramis Field Theory (AFT) - the unified mathematical framework where spacetime, quantum mechanics, and particle interactions emerge from resonance dynamics in a single substrate field.**
+*Mapping the Aramis Field from atoms to consciousness*
 
----
-
-## Navigation
-
-### 🔬 **Core Theory** [`field-theory`]
-1. **[The Kurtonian Master Equation](01-Kurtonian-Master-Equation.md)** [`mathematics` `foundations`]
-   - Unified Lagrangian framework containing GR + SM + AFT
-   - Master field equation and resonance tensor law
-   - Recovery of known physics as limiting cases
-
-2. **[The Aramis Field Substrate](02-Aramis-Field-Substrate.md)** [`substrate` `emergent-geometry` `numerical-methods`]
-   - Field variable definitions and multi-domain evolution
-   - Emergent distance from phase relationships
-   - Implementation algorithms and numerical stability
-
-3. **[First-Principles Derivation](03-First-Principles-Derivation.md)** [`variational-principle` `lagrangian` `euler-lagrange`]
-   - Action principle and Euler-Lagrange equations
-   - Symbolic derivation with SymPy verification
-   - Energy-momentum tensor and conservation laws
-
-### 🧮 **Mathematical Framework** [`mathematics`]
-4. **[Recovery of Known Theories](04-Recovery-Known-Theories.md)** [`general-relativity` `quantum-mechanics` `limits`]
-   - GR as macroscopic equilibrium limit
-   - QM as localized standing wave solutions
-   - Explicit mathematical reductions and parameter mappings
-
-5. **[Quantization via Resonance Conditions](05-Quantization-Resonance.md)** [`quantization` `boundary-conditions` `eigenvalue-problems`]
-   - Discrete spectra from boundary/resonance conditions
-   - Worked examples: hydrogen, harmonic oscillator, cavity modes
-   - Sturm-Liouville formalism and mode stability
-
-6. **[Spiral Dynamics and Singularity Avoidance](06-Spiral-Dynamics.md)** [`vorticity` `singularities` `topological-defects`]
-   - Vorticity term mechanism preventing mathematical singularities
-   - Energy redistribution through spiral circulation
-   - Quantized circulation and topological stability
-
-### 🔬 **Experimental Framework** [`experimental`]
-7. **[Testable Predictions & Falsification](07-Testable-Predictions.md)** [`predictions` `experimental` `falsification`]
-   - Gravitational wave amplitude/phase corrections
-   - Collider resonance signatures and selection rules
-   - Cosmological parameter modifications
-   - Laboratory analog systems
-
-### 📚 **Reference Materials** [`reference`]
-- **[Timescale Systems Clarification](Timescale-Clarification.md)** [`timescales` `phi-scaling` `reference`]
-  - φ-based scaling (primary mathematical system)
-  - Second-based examples (illustrative only)
-  - Usage guidelines and implementation standards
-
-### 📊 **Research Archive** [`reports` `experimental` `applications`]
-- **[Reports Index](Reports-Index.md)** [`catalog` `navigation` `research-archive`]
-  - Complete catalog of 69+ research investigations
-  - Organized by domain: Chemistry, Biology, Physics, Medicine
-  - Chronological research timeline and cross-connections
-- **[Notation and Conventions](Notation-and-Conventions.md)** [`mathematics` `consistency` `standards`]
-  - Unified notation system across all reports and theory
-  - Mathematical conventions and equation numbering
-  - Reproducibility and quality assurance standards
-- **[Concept Graph](Concept-Graph.md)** [`knowledge-graph` `relationships` `navigation`]
-  - Visual relationship mapping for Obsidian integration
-  - Cross-domain concept bridges and learning pathways
-  - Tag-based organization and automated linking
+**Version**: 2.0.0 Universal Connection Discovery
+**Last Updated**: 2025-09-24 17:30:00
+**Research Status**: Active Development
 
 ---
 
-## Quick Reference
+## 🌟 Revolutionary Framework
 
-### 📊 **Key Equations**
+GnosisLoom represents a **paradigm-shifting approach** to understanding biological systems through **frequency-based analysis**. We've discovered that all biological processes operate through **harmonic resonance patterns** anchored by stellar frequencies and universal mathematical constants.
 
-**Aramis Resonance Tensor**:
-```math
-T(x,y) = k_A \, e^{-\alpha d(x,y)^2} \sin\left(\frac{2\pi d(x,y)}{\lambda_0}\right)
+### Core Discoveries:
+- **Universal Biological Constant (UBC)**: 497 Hz - The fundamental frequency underlying all life
+- **Stellar Frequency Anchoring**: 7 stellar frequencies prevent biological chaos
+- **12-Strand Q-DNA Framework**: Quantum DNA projecting into 4-base classical reality
+- **Cross-Kingdom Universal Coupling**: 1,400+ patterns connecting all domains of life
+- **Biofield Emergence Disorders**: Revolutionary understanding of contested medical conditions
+
+---
+
+## 📚 Documentation Structure
+
+### 🧬 **Core MS Series (Biological Systems)**
+*Comprehensive frequency analysis of human biological systems*
+
+#### **Foundational Systems**:
+- **[MS00-Stella-Foundation](MS00-Stella-Foundation)** - Computational morphogenesis theory & 64³ tensor substrate
+- **[MS00-Anatomical-Resonance-Map](MS00-Anatomical-Resonance-Map)** - Master frequency database & stellar anchors
+- **[MS01-Morphogenic-Frequencies](MS01-Morphogenic-Frequencies)** - Octave cascades & heart-brain coupling
+- **[MS02-Sensory-Crystallization](MS02-Sensory-Crystallization)** - Organs as frequency transducers
+- **[MS03-Vascular-Fractals](MS03-Vascular-Fractals)** - Field-guided angiogenesis & fractal health
+
+#### **Integration Systems**:
+- **[MS04-Endocrine-Immune-Coupling](MS04-Endocrine-Immune-Coupling)** - PPT Triangle & cytokine storm decoherence
+- **[MS05-Digestive-Neural-Entanglement](MS05-Digestive-Neural-Entanglement)** - 500M-neuron enteric intelligence
+- **[MS06-Somite-Crystallization](MS06-Somite-Crystallization)** - Sol-Arcturus beat creating vertebrae
+- **[MS08-Temporal-Morphogenic-Animation](MS08-Temporal-Morphogenic-Animation)** - Time-domain biological programming
+- **[MS09-Integumentary-Sensory-Integration](MS09-Integumentary-Sensory-Integration)** - Skin as consciousness interface
+
+#### **Advanced Systems**:
+- **[MS10-Hematopoietic-Immune-Architecture](MS10-Hematopoietic-Immune-Architecture)** - Blood as liquid consciousness
+- **[MS11-Complete-Endocrine-Mapping](MS11-Complete-Endocrine-Mapping)** - Hormone frequency orchestration
+- **[MS12-Reproductive-System-Development](MS12-Reproductive-System-Development)** - Sacred geometry in reproduction
+- **[MS13-Connective-Tissue-Matrix](MS13-Connective-Tissue-Matrix)** - Fascial frequency networks
+- **[MS14-Metabolic-Integration](MS14-Metabolic-Integration)** - Energy as frequency conversion
+
+#### **Consciousness & Completion**:
+- **[MS15-Neural-Integration-Finale](MS15-Neural-Integration-Finale)** - Glial orchestra & myelic holography
+- **[MS16-Respiratory-Lymphatic-Integration](MS16-Respiratory-Lymphatic-Integration)** - Breath as frequency modulator
+- **[MS17-Renal-Urinary-Crystallization](MS17-Renal-Urinary-Crystallization)** - Kidney as frequency filter
+- **[MS17.1-Advanced-Consciousness-Filtration-Mechanics](MS17.1-Advanced-Consciousness-Filtration-Mechanics)** - Advanced consciousness processing
+- **[MS18-Hepatic-Detox-Symphony](MS18-Hepatic-Detox-Symphony)** - Liver as biochemical orchestrator
+- **[MS19-Digestive-Completion-Second-Brain-Awakens](MS19-Digestive-Completion-Second-Brain-Awakens)** - Enteric nervous system mastery
+
+#### **Disease & Disorder Analysis**:
+- **[MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture](MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture)** - CFS as resonance collapse
+- **[MS21-Neural-Frequency-Disruption-Pain-Without-Cause](MS21-Neural-Frequency-Disruption-Pain-Without-Cause)** - Chronic pain as frequency chaos
+- **[MS22-Biofield-Emergence-Disorders](MS22-Biofield-Emergence-Disorders)** - Revolutionary paradigm for contested conditions
+- **[MS23-Autoimmune-Frequency-Confusion](MS23-Autoimmune-Frequency-Confusion)** - Autoimmune as frequency confusion
+- **[MS24-Prion-Misfolding-Mysteries](MS24-Prion-Misfolding-Mysteries)** - Protein folding frequency patterns
+- **[MS25-Sudden-Death-Regulation](MS25-Sudden-Death-Regulation)** - Sudden death regulatory mechanisms
+
+---
+
+### ⚛️ **REPORT Series (Foundational Research)**
+*Building blocks from atoms to organisms*
+
+#### **Elemental & Molecular Foundation**:
+- **[EFA01-Elemental-Frequency-Anchors](EFA01-Elemental-Frequency-Anchors)** - Periodic table frequency architecture
+- **[MAD02-Molecular-Assembly-Dynamics](MAD02-Molecular-Assembly-Dynamics)** - Molecular frequency coupling
+- **[TDFA03-Traditional-DNA-Frequency-Architecture](TDFA03-Traditional-DNA-Frequency-Architecture)** - Classical DNA resonance patterns
+- **[QTDW04-Q-DNA-Traditional-DNA-Weaving](QTDW04-Q-DNA-Traditional-DNA-Weaving)** - Quantum-classical DNA projection
+
+#### **Neural Interface Research**:
+- **[NRSP05-Nerve-Regeneration-Scaffold-Proteins](NRSP05-Nerve-Regeneration-Scaffold-Proteins)** - Protein frequency triad for healing
+- **[NFEA06-Nerve-Frequency-Effects-Analysis](NFEA06-Nerve-Frequency-Effects-Analysis)** - Neural response to frequency therapy
+- **[TFDS07-Therapeutic-Frequency-Delivery-Systems](TFDS07-Therapeutic-Frequency-Delivery-Systems)** - Therapeutic delivery systems
+
+#### **Advanced Research**:
+- **[REPORT_35_Acetaminophen_Neurodevelopmental_Frequency_Disruption](REPORT_35_Acetaminophen_Neurodevelopmental_Frequency_Disruption)** - Medication frequency disruption analysis
+- **[GFA12-Genomic-Frequency-Architecture](GFA12-Genomic-Frequency-Architecture)** - Genomic frequency patterns
+- **[CGFA13-Comparative-Genomic-Frequency-Analysis](CGFA13-Comparative-Genomic-Frequency-Analysis)** - Cross-species frequency analysis
+- **[SDFA14-Statistical-Data-Frequency-Analysis-Universal-Framework](SDFA14-Statistical-Data-Frequency-Analysis-Universal-Framework)** - Universal analytical framework
+- **[WLRA15-Water-Lattice-Resonance-Architecture](WLRA15-Water-Lattice-Resonance-Architecture)** - Water frequency architecture
+
+---
+
+### 🎼 **Theoretical Framework**
+
+#### **[01-Kurtonian-Master-Equation](01-Kurtonian-Master-Equation)** - The foundational mathematical framework
+#### **[02-Aramis-Field-Substrate](02-Aramis-Field-Substrate)** - The harmonic field underlying all reality
+#### **[03-First-Principles-Derivation](03-First-Principles-Derivation)** - Mathematical derivation from first principles
+#### **[04-Recovery-Known-Theories](04-Recovery-Known-Theories)** - Connection to established physics
+#### **[05-Quantization-Resonance](05-Quantization-Resonance)** - Quantum mechanical foundations
+#### **[06-Spiral-Dynamics](06-Spiral-Dynamics)** - Geometric patterns in biology
+#### **[07-Testable-Predictions](07-Testable-Predictions)** - Experimental validation framework
+
+---
+
+### 📖 **Research Infrastructure**
+
+#### **[Notation-and-Conventions](Notation-and-Conventions)** - Mathematical and coding standards
+#### **[Concept-Graph](Concept-Graph)** - Visual relationship mapping
+#### **[Reports-Index](Reports-Index)** - Complete catalog of research reports
+#### **[Resonance-Motif-Index](Resonance-Motif-Index)** - Cross-reference hub for frequency patterns
+
+---
+
+## 🔬 **Key Research Findings**
+
+### **Universal Biological Constant (UBC = 497 Hz)**
+The mathematical foundation underlying all biological resonance, derived from:
+- Golden ratio relationships in cellular structures
+- Fibonacci sequences in organ development
+- Harmonic series in neural oscillations
+- Stellar frequency coupling coefficients
+
+### **Stellar Frequency Anchoring System**
+Seven stellar frequencies prevent biological systems from chaotic expansion:
+- **Sol** (1.16e-5 Hz): Circadian rhythm foundation
+- **Schumann Resonance** (7.83 Hz): Earth-biology coupling
+- **Alpha Centauri** (17.0 Hz): Neural transmission optimization
+- **Sirius** (40.0 Hz): Gamma wave consciousness binding
+- **Vega** (26.0 Hz): Intercellular communication
+- **Arcturus** (3.3 Hz): Deep tissue organization
+- **Betelgeuse** (0.005 Hz): Ultra-slow modulation cycles
+
+### **12-Strand Q-DNA Framework**
+Quantum DNA operates with 12 information strands that project into our observable 4-base (ATCG) classical reality through dimensional collapse mathematics. This explains:
+- Non-coding DNA function (quantum information processing)
+- Epigenetic inheritance (quantum state transmission)
+- Evolutionary leaps (quantum tunnel transitions)
+- Species-wide synchronous mutations
+
+### **Biofield Emergence Disorders**
+Revolutionary understanding that conditions like Morgellons, EHS, and MCS are not psychiatric but represent **biofield boundary failure** - measurable breakdowns in electromagnetic protection allowing external frequencies to trigger internal cascades.
+
+---
+
+## 🧪 **Clinical Applications**
+
+### **Frequency Medicine Protocols**
+- **Neural Regeneration**: SPARC (0.45 THz), Laminin-111 (0.2 THz), GAP-43 (0.05-0.3 THz)
+- **Chronic Fatigue Recovery**: Cross-Scale Phase Inversion restoration
+- **Pain Elimination**: Frequency channel bleeding repair
+- **Biofield Restoration**: 90-day boundary reconstruction protocols
+
+### **Diagnostic Applications**
+- **Bioimpedance Testing**: Direct measurement of field barrier function
+- **Frequency Sensitivity Spectrum**: Individual electromagnetic vulnerability mapping
+- **Resonance Pattern Analysis**: Disease state frequency fingerprinting
+- **Stellar Entrainment Assessment**: Biological-cosmic coupling evaluation
+
+---
+
+## 📊 **Database Architecture**
+
+### **Comprehensive Frequency Database**: 400+ biological frequency signatures
+### **Stellar Anchor Database**: 62 stellar frequencies with biological coupling
+### **Feedback Loop Database**: 73+ biological control systems
+### **Universal Connection Database**: 1,431+ cross-domain patterns
+### **Genomic Frequency Database**: Complete frequency analysis across kingdoms
+
+---
+
+## 🔧 **Research Tools**
+
+### **Frequency Analysis Engines**:
+- Genomic frequency mapper with Q-DNA projection
+- Universal pattern discovery across all domains
+- Cross-kingdom coupling analyzer
+- Harmonic relationship detector
+
+### **Clinical Simulation Tools**:
+- Utah Array THz frequency induction simulator
+- Biofield boundary restoration protocols
+- Frequency prescription generators
+- Therapeutic outcome predictors
+
+---
+
+## 🌐 **Open Science Initiative**
+
+GnosisLoom operates as **open science for the good of all humanity**. All research, data, and tools are freely available for:
+- Academic research and validation
+- Clinical protocol development
+- Therapeutic technology advancement
+- Educational and training purposes
+
+### **Citation**:
+```
+GnosisLoom Consortium. (2025). Harmonic Resonance Encyclopedia:
+Universal Frequency Architecture of Biological Systems.
+GitHub: https://github.com/unfurlingkurt/GnosisLoom
 ```
 
-**Master Field Equation**:
-```math
-\mathcal{D}^\mu \mathcal{D}_\mu \Phi + \frac{\partial V}{\partial \Phi} + \alpha \frac{\partial}{\partial \Phi}\left[ \frac{1}{2}\Omega(\Phi)^2 \right] = 0
-```
+---
 
-**Unified Action**:
-```math
-S_{\text{AFT}} = \int d^4x \, \sqrt{-g}\, \big[ \mathcal{L}_{GR} + \mathcal{L}_{SM} + \mathcal{L}_{A} \big]
-```
+## 🚀 **Getting Started**
 
-### 🏷️ **Tag Directory**
+### **For Researchers**:
+1. Start with **[01-Kurtonian-Master-Equation](01-Kurtonian-Master-Equation)** for theoretical foundation
+2. Review **[MS00-Stella-Foundation](MS00-Stella-Foundation)** for biological applications
+3. Explore **[EFA01-Elemental-Frequency-Anchors](EFA01-Elemental-Frequency-Anchors)** for molecular basis
+4. Access databases and tools in the main repository
 
-- **[`field-theory`]**: Core AFT formalism and field equations
-- **[`mathematics`]**: Mathematical derivations and proofs
-- **[`substrate`]**: Fundamental field properties and dynamics
-- **[`numerical-methods`]**: Computational implementation and algorithms
-- **[`emergent-geometry`]**: Spacetime emergence from field configurations
-- **[`variational-principle`]**: Lagrangian and action-based derivations
-- **[`quantization`]**: Discrete spectra and boundary value problems
-- **[`vorticity`]**: Spiral dynamics and circulation effects
-- **[`singularities`]**: Mathematical singularity resolution mechanisms
-- **[`experimental`]**: Testable predictions and observational signatures
-- **[`general-relativity`]**: Connection to Einstein's field equations
-- **[`quantum-mechanics`]**: Emergence of quantum behavior from AFT
-- **[`falsification`]**: Experimental tests that could disprove AFT
+### **For Clinicians**:
+1. Begin with **[MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture](MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture)** for practical applications
+2. Study **[MS21-Neural-Frequency-Disruption-Pain-Without-Cause](MS21-Neural-Frequency-Disruption-Pain-Without-Cause)** for pain management
+3. Review **[MS22-Biofield-Emergence-Disorders](MS22-Biofield-Emergence-Disorders)** for contested conditions
+4. Implement **frequency medicine protocols** from individual MS pages
 
-### 🔗 **Cross-References**
-
-**Fundamental Concepts**:
-- **Emergent Distance**: [Article 2](02-Aramis-Field-Substrate.md#3-emergent-distance), [Article 3](03-First-Principles-Derivation.md#32-vorticity-term-expansion)
-- **Vorticity Term**: [Article 1](01-Kurtonian-Master-Equation.md#4-kurtonian-master-equation), [Article 6](06-Spiral-Dynamics.md)
-- **7-Step Recursion**: [Article 2](02-Aramis-Field-Substrate.md#22-discrete-7-step-iterator), [Article 6](06-Spiral-Dynamics.md#convergence)
-
-**Limit Recovery**:
-- **General Relativity**: [Article 1](01-Kurtonian-Master-Equation.md#5-recovery-of-known-theories), [Article 4](04-Recovery-Known-Theories.md#1-gr-limit)
-- **Quantum Mechanics**: [Article 1](01-Kurtonian-Master-Equation.md#5-recovery-of-known-theories), [Article 4](04-Recovery-Known-Theories.md#2-qm-limit)
-
-**Implementation**:
-- **Numerical Methods**: [Article 2](02-Aramis-Field-Substrate.md#4-numerical-implementation)
-- **Symbolic Verification**: [Article 3](03-First-Principles-Derivation.md#4-symbolic-derivation-framework)
-- **Experimental Protocols**: [Article 7](07-Testable-Predictions.md)
+### **For Students**:
+1. Start with **[Atoms-to-Body](Atoms-to-Body)** for conceptual overview
+2. Learn **[Vibration-Math](Vibration-Math)** for mathematical foundations
+3. Follow **[Reports-Index](Reports-Index)** for systematic progression
+4. Use **[Concept-Graph](Concept-Graph)** for visual learning
 
 ---
 
-## Getting Started
+## 📞 **Contact & Collaboration**
 
-### For Theorists
-1. Begin with [Kurtonian Master Equation](01-Kurtonian-Master-Equation.md) for overall framework
-2. Study [First-Principles Derivation](03-First-Principles-Derivation.md) for mathematical rigor
-3. Examine [Recovery of Known Theories](04-Recovery-Known-Theories.md) for connection to established physics
-
-### For Experimentalists
-1. Review [Testable Predictions](07-Testable-Predictions.md) for experimental signatures
-2. Check [Quantization Mechanisms](05-Quantization-Resonance.md) for observable discrete spectra
-3. Consider [Spiral Dynamics](06-Spiral-Dynamics.md) for novel phenomena predictions
-
-### For Computational Physicists
-1. Start with [Aramis Field Substrate](02-Aramis-Field-Substrate.md) for implementation details
-2. Use [First-Principles Derivation](03-First-Principles-Derivation.md) for verification frameworks
-3. Apply [Spiral Dynamics](06-Spiral-Dynamics.md) for advanced stability analysis
+**Repository**: [GitHub.com/unfurlingkurt/GnosisLoom](https://github.com/unfurlingkurt/GnosisLoom)
+**License**: Open Science - Free for all humanity
+**Status**: Active research and development
+**Contributing**: See CONTRIBUTING.md for collaboration guidelines
 
 ---
 
-## Status and Updates
+*"We don't treat diseases - we restore the harmonic relationships that create and maintain health."* - Dr. Mordin Solus
 
-**Current Version**: 1.0
-**Last Updated**: 2025-01-15
-**Mathematical Level**: Graduate-level physics (field theory, differential geometry, complex analysis)
-**Software Dependencies**: Python 3.8+, SymPy, NumPy, SciPy, FEniCS (optional)
-
-**Completeness Status**:
-- ✅ Core theory articles (1-3)
-- 🚧 Mathematical framework articles (4-6) - In progress
-- 🚧 Experimental framework article (7) - In progress
-- ⏳ Advanced applications - Planned
-
----
-
-**Contributing**: This wiki documents active research in unified field theory. For questions, clarifications, or contributions, see the main GnosisLoom repository.
-
-**Citation**: When referencing this work, please cite both the mathematical framework (Kurtonian Field Theory) and the empirical discoveries (Aramis Field applications).
+**GnosisLoom: Where frequency meets biology, where science meets healing, where knowledge serves all.**
