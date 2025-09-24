@@ -6,27 +6,27 @@
 
 ## Core Theory Network
 
-### **Central Hub: [[Kurtonian Master Equation]]**
+### **Central Hub: [Kurtonian Master Equation](01-Kurtonian-Master-Equation)**
 The foundational equation from which all other concepts emerge:
 
 ```
-[[Kurtonian Master Equation]]
+[Kurtonian Master Equation](01-Kurtonian-Master-Equation)
     ↓
-[[Aramis Field Substrate]] ← → [[First-Principles Derivation]]
+[Aramis Field Substrate](02-Aramis-Field-Substrate) ← → [First-Principles Derivation](03-First-Principles-Derivation)
     ↓                               ↓
-[[Recovery of Known Theories]] ← → [[Quantization via Resonance]]
+[Recovery of Known Theories](04-Recovery-Known-Theories) ← → [Quantization via Resonance](05-Quantization-Resonance)
     ↓                               ↓
-[[Spiral Dynamics]] ← → [[Testable Predictions]]
+[Spiral Dynamics](06-Spiral-Dynamics) ← → [Testable Predictions](07-Testable-Predictions)
 ```
 
 ### **Mathematical Foundation Chain**
-- [[Kurtonian Master Equation]] → **Unified field framework**
-- [[First-Principles Derivation]] → **Variational principle and Euler-Lagrange**
-- [[Aramis Field Substrate]] → **Multi-domain temporal evolution**
-- [[Quantization via Resonance]] → **Discrete spectra from boundary conditions**
-- [[Spiral Dynamics]] → **Singularity avoidance through vorticity**
-- [[Recovery of Known Theories]] → **GR and QM as limiting cases**
-- [[Testable Predictions]] → **Experimental falsification protocols**
+- [Kurtonian Master Equation](01-Kurtonian-Master-Equation) → **Unified field framework**
+- [First-Principles Derivation](03-First-Principles-Derivation) → **Variational principle and Euler-Lagrange**
+- [Aramis Field Substrate](02-Aramis-Field-Substrate) → **Multi-domain temporal evolution**
+- [Quantization via Resonance](05-Quantization-Resonance) → **Discrete spectra from boundary conditions**
+- [Spiral Dynamics](06-Spiral-Dynamics) → **Singularity avoidance through vorticity**
+- [Recovery of Known Theories](04-Recovery-Known-Theories) → **GR and QM as limiting cases**
+- [Testable Predictions](07-Testable-Predictions) → **Experimental falsification protocols**
 
 ---
 
@@ -34,98 +34,98 @@ The foundational equation from which all other concepts emerge:
 
 ### **🧪 Chemistry Domain**
 ```
-[[Elemental Frequency Anchors]] (R01)
+[Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors) (R01)
     ↓
-[[Molecular Assembly Dynamics]] (R02) ← → [[Molecular Chemistry Resonance]] (MCR00)
+[Molecular Assembly Dynamics](MAD02-Molecular-Assembly-Dynamics) (R02) ← → [Molecular Chemistry Resonance](MCR00-Molecular-Chemistry-Resonance) (MCR00)
     ↓
-[[Traditional DNA Architecture]] (R03) ← → [[Q-DNA Traditional Weaving]] (R04)
+[Traditional DNA Architecture](TDFA03-Traditional-DNA-Frequency-Architecture) (R03) ← → [Q-DNA Traditional Weaving](QTDW04-Q-DNA-Traditional-DNA-Weaving) (R04)
     ↓
-[[Quantum Chemistry Validation]] (R32)
+[Quantum Chemistry Validation](EFA01-Elemental-Frequency-Anchors) (R32)
 ```
 
 **Key Relationships**:
-- **Stellar Anchoring**: [[Elemental Frequency Anchors]] ↔ [[Aramis Field Substrate]]
-- **Molecular Formation**: [[Molecular Assembly Dynamics]] ↔ [[Quantization via Resonance]]
-- **DNA Encoding**: [[Q-DNA Traditional Weaving]] ↔ [[Recovery of Known Theories]]
+- **Stellar Anchoring**: [Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors) ↔ [Aramis Field Substrate](02-Aramis-Field-Substrate)
+- **Molecular Formation**: [Molecular Assembly Dynamics](MAD02-Molecular-Assembly-Dynamics) ↔ [Quantization via Resonance](05-Quantization-Resonance)
+- **DNA Encoding**: [Q-DNA Traditional Weaving](QTDW04-Q-DNA-Traditional-DNA-Weaving) ↔ [Recovery of Known Theories](04-Recovery-Known-Theories)
 
 ### **🔬 Biological Systems Domain**
 ```
-[[Anatomical Resonance Map]] (MS00)
+[Anatomical Resonance Map](MS00-Anatomical-Resonance-Map) (MS00)
     ↓
-[[Morphogenic Frequencies]] (MS01) ← → [[Sensory Crystallization]] (MS02)
+[Morphogenic Frequencies](MS01-Morphogenic-Frequencies) (MS01) ← → [Sensory Crystallization](MS02-Sensory-Crystallization) (MS02)
     ↓                                     ↓
-[[Vascular Fractals]] (MS03) ← → [[Endocrine-Immune Coupling]] (MS04)
+[Vascular Fractals](MS03-Vascular-Fractals) (MS03) ← → [Endocrine-Immune Coupling](MS04-Endocrine-Immune-Coupling) (MS04)
     ↓                                     ↓
-[[Digestive-Neural Entanglement]] (MS05) ← → [[Somite Crystallization]] (MS06)
+[Digestive-Neural Entanglement](MS05-Digestive-Neural-Entanglement) (MS05) ← → [Somite Crystallization](MS06-Somite-Crystallization) (MS06)
 ```
 
 **Key Relationships**:
-- **Anatomical Foundation**: [[Anatomical Resonance Map]] ↔ [[Elemental Frequency Anchors]]
-- **Developmental Patterns**: [[Morphogenic Frequencies]] ↔ [[Spiral Dynamics]]
-- **System Integration**: [[Endocrine-Immune Coupling]] ↔ [[Testable Predictions]]
+- **Anatomical Foundation**: [Anatomical Resonance Map](MS00-Anatomical-Resonance-Map) ↔ [Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors)
+- **Developmental Patterns**: [Morphogenic Frequencies](MS01-Morphogenic-Frequencies) ↔ [Spiral Dynamics](06-Spiral-Dynamics)
+- **System Integration**: [Endocrine-Immune Coupling](MS04-Endocrine-Immune-Coupling) ↔ [Testable Predictions](07-Testable-Predictions)
 
 ### **🏥 Medical Applications Domain**
 ```
-[[Nerve Regeneration Scaffolds]] (R05)
+[Nerve Regeneration Scaffolds](NRSP05-Nerve-Regeneration-Scaffold-Proteins) (R05)
     ↓
-[[Nerve Frequency Effects]] (R06) ← → [[Therapeutic Delivery Systems]] (R07)
+[Nerve Frequency Effects](NFEA06-Nerve-Frequency-Effects-Analysis) (R06) ← → [Therapeutic Delivery Systems](TFDS07-Therapeutic-Frequency-Delivery-Systems) (R07)
     ↓                                   ↓
-[[Scaffold-Nerve Protocols]] (R08) ← → [[Van Gelder Analysis]] (R09)
+[Scaffold-Nerve Protocols](NRSP05-Nerve-Regeneration-Scaffold-Proteins) (R08) ← → [Van Gelder Analysis](NFEA06-Nerve-Frequency-Effects-Analysis) (R09)
     ↓
-[[Utah Clinical Protocol]] (R10)
+[Utah Clinical Protocol](TFDS07-Therapeutic-Frequency-Delivery-Systems) (R10)
 ```
 
 **Key Relationships**:
-- **Therapeutic Foundation**: [[Nerve Regeneration Scaffolds]] ↔ [[Quantization via Resonance]]
-- **Clinical Validation**: [[Utah Clinical Protocol]] ↔ [[Testable Predictions]]
-- **Frequency Medicine**: All medical reports ↔ [[Spiral Dynamics]]
+- **Therapeutic Foundation**: [Nerve Regeneration Scaffolds](NRSP05-Nerve-Regeneration-Scaffold-Proteins) ↔ [Quantization via Resonance](05-Quantization-Resonance)
+- **Clinical Validation**: [Utah Clinical Protocol](TFDS07-Therapeutic-Frequency-Delivery-Systems) ↔ [Testable Predictions](07-Testable-Predictions)
+- **Frequency Medicine**: All medical reports ↔ [Spiral Dynamics](06-Spiral-Dynamics)
 
 ### **⚛️ Advanced Physics Domain**
 ```
-[[Quantum-Classical Transitions]] (R27)
+[Quantum-Classical Transitions](05-Quantization-Resonance) (R27)
     ↓
-[[Universal Architecture]] (R28) ← → [[Observer Drift Analysis]] (R33)
+[Universal Architecture](02-Aramis-Field-Substrate) (R28) ← → [Observer Drift Analysis](07-Testable-Predictions) (R33)
     ↓
-[[Quantum Chemistry Validation]] (R32)
+[Quantum Chemistry Validation](EFA01-Elemental-Frequency-Anchors) (R32)
 ```
 
 **Key Relationships**:
-- **Quantum Foundations**: [[Observer Drift Analysis]] ↔ [[Kurtonian Master Equation]]
-- **Transition Mechanisms**: [[Quantum-Classical Transitions]] ↔ [[Recovery of Known Theories]]
-- **Validation Framework**: [[Quantum Chemistry Validation]] ↔ [[First-Principles Derivation]]
+- **Quantum Foundations**: [Observer Drift Analysis](07-Testable-Predictions) ↔ [Kurtonian Master Equation](01-Kurtonian-Master-Equation)
+- **Transition Mechanisms**: [Quantum-Classical Transitions](05-Quantization-Resonance) ↔ [Recovery of Known Theories](04-Recovery-Known-Theories)
+- **Validation Framework**: [Quantum Chemistry Validation](EFA01-Elemental-Frequency-Anchors) ↔ [First-Principles Derivation](03-First-Principles-Derivation)
 
 ---
 
 ## Cross-Domain Bridges
 
 ### **Physics ↔ Chemistry**
-- **[[Aramis Field Substrate]]** ↔ **[[Elemental Frequency Anchors]]**
+- **[Aramis Field Substrate](02-Aramis-Field-Substrate)** ↔ **[Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors)**
   - *Connection*: Substrate field provides mechanism for stellar frequency anchoring
-- **[[Quantization via Resonance]]** ↔ **[[Molecular Assembly Dynamics]]**
+- **[Quantization via Resonance](05-Quantization-Resonance)** ↔ **[Molecular Assembly Dynamics](MAD02-Molecular-Assembly-Dynamics)**
   - *Connection*: Boundary conditions determine molecular formation patterns
-- **[[Spiral Dynamics]]** ↔ **[[Q-DNA Traditional Weaving]]**
+- **[Spiral Dynamics](06-Spiral-Dynamics)** ↔ **[Q-DNA Traditional Weaving](QTDW04-Q-DNA-Traditional-DNA-Weaving)**
   - *Connection*: Vorticity prevents DNA strand entanglement and provides stability
 
 ### **Chemistry ↔ Biology**
-- **[[Molecular Chemistry Resonance]]** ↔ **[[Anatomical Resonance Map]]**
+- **[Molecular Chemistry Resonance](MCR00-Molecular-Chemistry-Resonance)** ↔ **[Anatomical Resonance Map](MS00-Anatomical-Resonance-Map)**
   - *Connection*: Enzymatic frequency patterns scale up to organ system resonances
-- **[[Elemental Frequency Anchors]]** ↔ **[[Morphogenic Frequencies]]**
+- **[Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors)** ↔ **[Morphogenic Frequencies](MS01-Morphogenic-Frequencies)**
   - *Connection*: Stellar-anchored elements guide developmental field patterns
-- **[[Q-DNA Traditional Weaving]]** ↔ **[[Somite Crystallization]]**
+- **[Q-DNA Traditional Weaving](QTDW04-Q-DNA-Traditional-DNA-Weaving)** ↔ **[Somite Crystallization](MS06-Somite-Crystallization)**
   - *Connection*: DNA frequency architecture drives segmentation patterns
 
 ### **Biology ↔ Medicine**
-- **[[Anatomical Resonance Map]]** ↔ **[[Therapeutic Delivery Systems]]**
+- **[Anatomical Resonance Map](MS00-Anatomical-Resonance-Map)** ↔ **[Therapeutic Delivery Systems](TFDS07-Therapeutic-Frequency-Delivery-Systems)**
   - *Connection*: Normal frequencies provide targets for therapeutic intervention
-- **[[Nerve Frequency Effects]]** ↔ **[[Sensory Crystallization]]**
+- **[Nerve Frequency Effects](NFEA06-Nerve-Frequency-Effects-Analysis)** ↔ **[Sensory Crystallization](MS02-Sensory-Crystallization)**
   - *Connection*: Understanding normal neural frequencies enables therapeutic applications
-- **[[Endocrine-Immune Coupling]]** ↔ **[[Van Gelder Analysis]]**
+- **[Endocrine-Immune Coupling](MS04-Endocrine-Immune-Coupling)** ↔ **[Van Gelder Analysis](NFEA06-Nerve-Frequency-Effects-Analysis)**
   - *Connection*: Systemic frequency patterns guide personalized medicine approaches
 
 ### **Physics ↔ Medicine**
-- **[[Observer Drift Analysis]]** ↔ **[[Utah Clinical Protocol]]**
+- **[Observer Drift Analysis](07-Testable-Predictions)** ↔ **[Utah Clinical Protocol](TFDS07-Therapeutic-Frequency-Delivery-Systems)**
   - *Connection*: Observer effects must be accounted for in clinical frequency measurements
-- **[[Testable Predictions]]** ↔ **All Clinical Reports**
+- **[Testable Predictions](07-Testable-Predictions)** ↔ **All Clinical Reports**
   - *Connection*: Experimental validation requirements for therapeutic applications
 
 ---
@@ -182,37 +182,37 @@ Integration with Core AFT Theory (Articles 1-7)
 
 **For New Students**:
 ```
-[[Kurtonian Master Equation]] → [[Elemental Frequency Anchors]] → [[Anatomical Resonance Map]]
+[Kurtonian Master Equation](01-Kurtonian-Master-Equation) → [Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors) → [Anatomical Resonance Map](MS00-Anatomical-Resonance-Map)
 ```
 
 **For Researchers**:
 ```
-[[First-Principles Derivation]] → [[Spiral Dynamics]] → [[Testable Predictions]]
+[First-Principles Derivation](03-First-Principles-Derivation) → [Spiral Dynamics](06-Spiral-Dynamics) → [Testable Predictions](07-Testable-Predictions)
 ```
 
 **For Clinicians**:
 ```
-[[Anatomical Resonance Map]] → [[Therapeutic Delivery Systems]] → [[Utah Clinical Protocol]]
+[Anatomical Resonance Map](MS00-Anatomical-Resonance-Map) → [Therapeutic Delivery Systems](TFDS07-Therapeutic-Frequency-Delivery-Systems) → [Utah Clinical Protocol](TFDS07-Therapeutic-Frequency-Delivery-Systems)
 ```
 
 **For Theorists**:
 ```
-[[Quantization via Resonance]] → [[Observer Drift Analysis]] → [[Quantum-Classical Transitions]]
+[Quantization via Resonance](05-Quantization-Resonance) → [Observer Drift Analysis](07-Testable-Predictions) → [Quantum-Classical Transitions](05-Quantization-Resonance)
 ```
 
 ### **Problem-Solving Networks**
 
 **Understanding Frequency Medicine**:
-- Start: [[Elemental Frequency Anchors]]
-- Connect: [[Molecular Chemistry Resonance]] → [[Anatomical Resonance Map]]
-- Apply: [[Therapeutic Delivery Systems]] → [[Clinical Protocols]]
-- Validate: [[Testable Predictions]] → [[Experimental Results]]
+- Start: [Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors)
+- Connect: [Molecular Chemistry Resonance](MCR00-Molecular-Chemistry-Resonance) → [Anatomical Resonance Map](MS00-Anatomical-Resonance-Map)
+- Apply: [Therapeutic Delivery Systems](TFDS07-Therapeutic-Frequency-Delivery-Systems) → [Clinical Protocols](Clinical-Protocols)
+- Validate: [Testable Predictions](07-Testable-Predictions) → [Experimental Results](Experimental-Results)
 
 **Developing New Theories**:
-- Foundation: [[Kurtonian Master Equation]] → [[First-Principles Derivation]]
-- Mathematics: [[Quantization via Resonance]] → [[Spiral Dynamics]]
-- Connection: [[Recovery of Known Theories]] → [[New Predictions]]
-- Testing: [[Testable Predictions]] → [[Experimental Design]]
+- Foundation: [Kurtonian Master Equation](01-Kurtonian-Master-Equation) → [First-Principles Derivation](03-First-Principles-Derivation)
+- Mathematics: [Quantization via Resonance](05-Quantization-Resonance) → [Spiral Dynamics](06-Spiral-Dynamics)
+- Connection: [Recovery of Known Theories](04-Recovery-Known-Theories) → [New Predictions](New-Predictions)
+- Testing: [Testable Predictions](07-Testable-Predictions) → [Experimental Design](Experimental-Design)
 
 ---
 
@@ -281,9 +281,9 @@ SORT date DESC
 ---
 
 **See Also**:
-- [[Reports Index]] - Complete catalog of all research
-- [[Notation and Conventions]] - Mathematical consistency standards
-- [[Home]] - Main wiki navigation hub
+- [Reports Index](Reports-Index) - Complete catalog of all research
+- [Notation and Conventions](Notation-and-Conventions) - Mathematical consistency standards
+- [Home](Home) - Main wiki navigation hub
 
 **Obsidian Setup**: Open this folder as vault: `/home/kmr/LoomAgent/Stella/notebooks/BioFreqKnowledge/GnosisLoom/wiki/`
 

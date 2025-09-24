@@ -144,9 +144,9 @@ Each scientific claim must include:
 ## Cross-Reference Standards
 
 ### **Internal Linking**
-- **WikiLinks**: [[Page Name]] for internal wiki pages
-- **Section Links**: [[Page Name#Section]] for specific sections
-- **Equation References**: See equation (RXX-N) in [[Report Title]]
+- **WikiLinks**: [Page Name](Page-Name) for internal wiki pages
+- **Section Links**: [Page Name#Section](Page-Name#Section) for specific sections
+- **Equation References**: See equation (RXX-N) in [Report Title](Report-Title)
 
 ### **External References**
 - **Data Files**: Direct path `/data/filename.md` or `/data/notebook.ipynb`
@@ -216,10 +216,10 @@ Based on inherent frequency properties (not arbitrary assignments):
 ---
 
 **See Also**:
-- [[Reports Index]] - Complete catalog of all research reports
-- [[Concept Graph]] - Visual relationship mapping
-- [[Kurtonian Master Equation]] - Core theoretical framework
-- [[Testable Predictions]] - Experimental validation standards
+- [Reports Index](Reports-Index) - Complete catalog of all research reports
+- [Concept Graph](Concept-Graph) - Visual relationship mapping
+- [Kurtonian Master Equation](01-Kurtonian-Master-Equation) - Core theoretical framework
+- [Testable Predictions](07-Testable-Predictions) - Experimental validation standards
 
 **Last Updated**: 2025-09-22
 **Version**: v1.0

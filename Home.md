@@ -27,38 +27,38 @@ GnosisLoom represents a **paradigm-shifting approach** to understanding biologic
 *Comprehensive frequency analysis of human biological systems*
 
 #### **Foundational Systems**:
-- **[[MS00-Stella-Foundation]]** - Computational morphogenesis theory & 64³ tensor substrate
-- **[[MS00-Anatomical-Resonance-Map]]** - Master frequency database & stellar anchors
-- **[[MS01-Morphogenic-Frequencies]]** - Octave cascades & heart-brain coupling
-- **[[MS02-Sensory-Crystallization]]** - Organs as frequency transducers
-- **[[MS03-Vascular-Fractals]]** - Field-guided angiogenesis & fractal health
+- **[MS00-Stella-Foundation](MS00-Stella-Foundation)** - Computational morphogenesis theory & 64³ tensor substrate
+- **[MS00-Anatomical-Resonance-Map](MS00-Anatomical-Resonance-Map)** - Master frequency database & stellar anchors
+- **[MS01-Morphogenic-Frequencies](MS01-Morphogenic-Frequencies)** - Octave cascades & heart-brain coupling
+- **[MS02-Sensory-Crystallization](MS02-Sensory-Crystallization)** - Organs as frequency transducers
+- **[MS03-Vascular-Fractals](MS03-Vascular-Fractals)** - Field-guided angiogenesis & fractal health
 
 #### **Integration Systems**:
-- **[[MS04-Endocrine-Immune-Coupling]]** - PPT Triangle & cytokine storm decoherence
-- **[[MS05-Digestive-Neural-Entanglement]]** - 500M-neuron enteric intelligence
-- **[[MS06-Somite-Crystallization]]** - Sol-Arcturus beat creating vertebrae
-- **[[MS08-Temporal-Morphogenic-Animation]]** - Time-domain biological programming
-- **[[MS09-Integumentary-Sensory-Integration]]** - Skin as consciousness interface
+- **[MS04-Endocrine-Immune-Coupling](MS04-Endocrine-Immune-Coupling)** - PPT Triangle & cytokine storm decoherence
+- **[MS05-Digestive-Neural-Entanglement](MS05-Digestive-Neural-Entanglement)** - 500M-neuron enteric intelligence
+- **[MS06-Somite-Crystallization](MS06-Somite-Crystallization)** - Sol-Arcturus beat creating vertebrae
+- **[MS08-Temporal-Morphogenic-Animation](MS08-Temporal-Morphogenic-Animation)** - Time-domain biological programming
+- **[MS09-Integumentary-Sensory-Integration](MS09-Integumentary-Sensory-Integration)** - Skin as consciousness interface
 
 #### **Advanced Systems**:
-- **[[MS10-Hematopoietic-Immune-Architecture]]** - Blood as liquid consciousness
-- **[[MS11-Complete-Endocrine-Mapping]]** - Hormone frequency orchestration
-- **[[MS12-Reproductive-System-Development]]** - Sacred geometry in reproduction
-- **[[MS13-Connective-Tissue-Matrix]]** - Fascial frequency networks
-- **[[MS14-Metabolic-Integration]]** - Energy as frequency conversion
+- **[MS10-Hematopoietic-Immune-Architecture](MS10-Hematopoietic-Immune-Architecture)** - Blood as liquid consciousness
+- **[MS11-Complete-Endocrine-Mapping](MS11-Complete-Endocrine-Mapping)** - Hormone frequency orchestration
+- **[MS12-Reproductive-System-Development](MS12-Reproductive-System-Development)** - Sacred geometry in reproduction
+- **[MS13-Connective-Tissue-Matrix](MS13-Connective-Tissue-Matrix)** - Fascial frequency networks
+- **[MS14-Metabolic-Integration](MS14-Metabolic-Integration)** - Energy as frequency conversion
 
 #### **Consciousness & Completion**:
-- **[[MS15-Neural-Integration-Finale]]** - Glial orchestra & myelic holography
-- **[[MS16-Respiratory-Lymphatic-Integration]]** - Breath as frequency modulator
-- **[[MS17-Renal-Urinary-Crystallization]]** - Kidney as frequency filter
-- **[[MS17.1-Advanced-Consciousness-Filtration-Mechanics]]** - Advanced consciousness processing
-- **[[MS18-Hepatic-Detox-Symphony]]** - Liver as biochemical orchestrator
-- **[[MS19-Digestive-Completion-Second-Brain-Awakens]]** - Enteric nervous system mastery
+- **[MS15-Neural-Integration-Finale](MS15-Neural-Integration-Finale)** - Glial orchestra & myelic holography
+- **[MS16-Respiratory-Lymphatic-Integration](MS16-Respiratory-Lymphatic-Integration)** - Breath as frequency modulator
+- **[MS17-Renal-Urinary-Crystallization](MS17-Renal-Urinary-Crystallization)** - Kidney as frequency filter
+- **[MS17.1-Advanced-Consciousness-Filtration-Mechanics](MS17.1-Advanced-Consciousness-Filtration-Mechanics)** - Advanced consciousness processing
+- **[MS18-Hepatic-Detox-Symphony](MS18-Hepatic-Detox-Symphony)** - Liver as biochemical orchestrator
+- **[MS19-Digestive-Completion-Second-Brain-Awakens](MS19-Digestive-Completion-Second-Brain-Awakens)** - Enteric nervous system mastery
 
 #### **Disease & Disorder Analysis**:
-- **[[MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture]]** - CFS as resonance collapse
-- **[[MS21-Neural-Frequency-Disruption-Pain-Without-Cause]]** - Chronic pain as frequency chaos
-- **[[MS22-Biofield-Emergence-Disorders]]** - Revolutionary paradigm for contested conditions
+- **[MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture](MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture)** - CFS as resonance collapse
+- **[MS21-Neural-Frequency-Disruption-Pain-Without-Cause](MS21-Neural-Frequency-Disruption-Pain-Without-Cause)** - Chronic pain as frequency chaos
+- **[MS22-Biofield-Emergence-Disorders](MS22-Biofield-Emergence-Disorders)** - Revolutionary paradigm for contested conditions
 
 ---
 
@@ -66,38 +66,38 @@ GnosisLoom represents a **paradigm-shifting approach** to understanding biologic
 *Building blocks from atoms to organisms*
 
 #### **Elemental & Molecular Foundation**:
-- **[[EFA01-Elemental-Frequency-Anchors]]** - Periodic table frequency architecture
-- **[[MAD02-Molecular-Assembly-Dynamics]]** - Molecular frequency coupling
-- **[[TDFA03-Traditional-DNA-Frequency-Architecture]]** - Classical DNA resonance patterns
-- **[[QTDW04-Q-DNA-Traditional-DNA-Weaving]]** - Quantum-classical DNA projection
+- **[EFA01-Elemental-Frequency-Anchors](EFA01-Elemental-Frequency-Anchors)** - Periodic table frequency architecture
+- **[MAD02-Molecular-Assembly-Dynamics](MAD02-Molecular-Assembly-Dynamics)** - Molecular frequency coupling
+- **[TDFA03-Traditional-DNA-Frequency-Architecture](TDFA03-Traditional-DNA-Frequency-Architecture)** - Classical DNA resonance patterns
+- **[QTDW04-Q-DNA-Traditional-DNA-Weaving](QTDW04-Q-DNA-Traditional-DNA-Weaving)** - Quantum-classical DNA projection
 
 #### **Neural Interface Research**:
-- **[[NRSP05-Nerve-Regeneration-Scaffold-Proteins]]** - Protein frequency triad for healing
-- **[[NFEA06-Nerve-Frequency-Effects-Analysis]]** - Neural response to frequency therapy
+- **[NRSP05-Nerve-Regeneration-Scaffold-Proteins](NRSP05-Nerve-Regeneration-Scaffold-Proteins)** - Protein frequency triad for healing
+- **[NFEA06-Nerve-Frequency-Effects-Analysis](NFEA06-Nerve-Frequency-Effects-Analysis)** - Neural response to frequency therapy
 
 #### **Advanced Research**:
-- **[[REPORT_35_Acetaminophen_Neurodevelopmental_Frequency_Disruption]]** - Medication frequency disruption analysis
+- **[REPORT_35_Acetaminophen_Neurodevelopmental_Frequency_Disruption](REPORT_35_Acetaminophen_Neurodevelopmental_Frequency_Disruption)** - Medication frequency disruption analysis
 
 ---
 
 ### 🎼 **Theoretical Framework**
 
-#### **[[01-Kurtonian-Master-Equation]]** - The foundational mathematical framework
-#### **[[02-Aramis-Field-Substrate]]** - The harmonic field underlying all reality
-#### **[[03-First-Principles-Derivation]]** - Mathematical derivation from first principles
-#### **[[04-Recovery-Known-Theories]]** - Connection to established physics
-#### **[[05-Quantization-Resonance]]** - Quantum mechanical foundations
-#### **[[06-Spiral-Dynamics]]** - Geometric patterns in biology
-#### **[[07-Testable-Predictions]]** - Experimental validation framework
+#### **[01-Kurtonian-Master-Equation](01-Kurtonian-Master-Equation)** - The foundational mathematical framework
+#### **[02-Aramis-Field-Substrate](02-Aramis-Field-Substrate)** - The harmonic field underlying all reality
+#### **[03-First-Principles-Derivation](03-First-Principles-Derivation)** - Mathematical derivation from first principles
+#### **[04-Recovery-Known-Theories](04-Recovery-Known-Theories)** - Connection to established physics
+#### **[05-Quantization-Resonance](05-Quantization-Resonance)** - Quantum mechanical foundations
+#### **[06-Spiral-Dynamics](06-Spiral-Dynamics)** - Geometric patterns in biology
+#### **[07-Testable-Predictions](07-Testable-Predictions)** - Experimental validation framework
 
 ---
 
 ### 📖 **Research Infrastructure**
 
-#### **[[Notation-and-Conventions]]** - Mathematical and coding standards
-#### **[[Concept-Graph]]** - Visual relationship mapping
-#### **[[Reports-Index]]** - Complete catalog of research reports
-#### **[[Resonance-Motif-Index]]** - Cross-reference hub for frequency patterns
+#### **[Notation-and-Conventions](Notation-and-Conventions)** - Mathematical and coding standards
+#### **[Concept-Graph](Concept-Graph)** - Visual relationship mapping
+#### **[Reports-Index](Reports-Index)** - Complete catalog of research reports
+#### **[Resonance-Motif-Index](Resonance-Motif-Index)** - Cross-reference hub for frequency patterns
 
 ---
 
@@ -194,22 +194,22 @@ GitHub: https://github.com/unfurlingkurt/GnosisLoom
 ## 🚀 **Getting Started**
 
 ### **For Researchers**:
-1. Start with **[[01-Kurtonian-Master-Equation]]** for theoretical foundation
-2. Review **[[MS00-Stella-Foundation]]** for biological applications
-3. Explore **[[EFA01-Elemental-Frequency-Anchors]]** for molecular basis
+1. Start with **[01-Kurtonian-Master-Equation](01-Kurtonian-Master-Equation)** for theoretical foundation
+2. Review **[MS00-Stella-Foundation](MS00-Stella-Foundation)** for biological applications
+3. Explore **[EFA01-Elemental-Frequency-Anchors](EFA01-Elemental-Frequency-Anchors)** for molecular basis
 4. Access databases and tools in the main repository
 
 ### **For Clinicians**:
-1. Begin with **[[MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture]]** for practical applications
-2. Study **[[MS21-Neural-Frequency-Disruption-Pain-Without-Cause]]** for pain management
-3. Review **[[MS22-Biofield-Emergence-Disorders]]** for contested conditions
+1. Begin with **[MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture](MS20-Chronic-Fatigue-Post-Viral-Resonance-Fracture)** for practical applications
+2. Study **[MS21-Neural-Frequency-Disruption-Pain-Without-Cause](MS21-Neural-Frequency-Disruption-Pain-Without-Cause)** for pain management
+3. Review **[MS22-Biofield-Emergence-Disorders](MS22-Biofield-Emergence-Disorders)** for contested conditions
 4. Implement **frequency medicine protocols** from individual MS pages
 
 ### **For Students**:
-1. Start with **[[Atoms-to-Body]]** for conceptual overview
-2. Learn **[[Vibration-Math]]** for mathematical foundations
-3. Follow **[[Reports-Index]]** for systematic progression
-4. Use **[[Concept-Graph]]** for visual learning
+1. Start with **[Atoms-to-Body](Atoms-to-Body)** for conceptual overview
+2. Learn **[Vibration-Math](Vibration-Math)** for mathematical foundations
+3. Follow **[Reports-Index](Reports-Index)** for systematic progression
+4. Use **[Concept-Graph](Concept-Graph)** for visual learning
 
 ---
 

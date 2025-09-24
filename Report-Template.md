@@ -76,19 +76,19 @@ author: Dr. Mordin Solus (Research Persona)
 
 **Boundary/Initial Conditions**:
 - [Specific conditions that determine solutions]
-- [Connection to [[Quantization via Resonance]] principles]
+- [Connection to [Quantization via Resonance](05-Quantization-Resonance) principles]
 
 **Derivation Path**:
-- **Starting Point**: [Connection to [[First-Principles Derivation]] or [[Kurtonian Master Equation]]]
+- **Starting Point**: [Connection to [First-Principles Derivation](03-First-Principles-Derivation) or [Kurtonian Master Equation](01-Kurtonian-Master-Equation)]
 - **Key Steps**: [Major mathematical transformations]
 - **Result**: [Final form and physical interpretation]
 
 ### 3.2 Connection to AFT Framework
 
 **Field Theory Links**:
-- **[[Aramis Field Substrate]]**: [How substrate field manifests in this system]
-- **[[Spiral Dynamics]]**: [Role of vorticity and singularity avoidance]
-- **[[Stellar Anchoring]]**: [Gravitational frequency locking mechanisms]
+- **[Aramis Field Substrate](02-Aramis-Field-Substrate)**: [How substrate field manifests in this system]
+- **[Spiral Dynamics](06-Spiral-Dynamics)**: [Role of vorticity and singularity avoidance]
+- **[Stellar Anchoring](Stellar-Anchoring)**: [Gravitational frequency locking mechanisms]
 
 ---
 
@@ -167,7 +167,7 @@ author: Dr. Mordin Solus (Research Persona)
 - **Test Method**: [How to measure this experimentally]
 - **Falsification Threshold**: [Quantitative disagreement level]
 - **Timeline**: [When results could be available]
-- **Connection**: Link to [[Testable Predictions]]
+- **Connection**: Link to [Testable Predictions](07-Testable-Predictions)
 
 **Prediction 2**: [Another specific measurable outcome]
 - **Test Method**: [Experimental approach]
@@ -193,23 +193,23 @@ author: Dr. Mordin Solus (Research Persona)
 ### 8.1 Physics Foundations
 
 **Core Theory Links**:
-- **[[Kurtonian Master Equation]]**: [How this report's discoveries connect to fundamental equation]
-- **[[Recovery of Known Theories]]**: [Relationship to GR/QM limiting cases]
-- **[[Spiral Dynamics]]**: [Role of vorticity in preventing singularities]
+- **[Kurtonian Master Equation](01-Kurtonian-Master-Equation)**: [How this report's discoveries connect to fundamental equation]
+- **[Recovery of Known Theories](04-Recovery-Known-Theories)**: [Relationship to GR/QM limiting cases]
+- **[Spiral Dynamics](06-Spiral-Dynamics)**: [Role of vorticity in preventing singularities]
 
 ### 8.2 Biological Applications
 
 **System Connections**:
-- **[[Anatomical Resonance Map]]**: [How findings relate to anatomical frequency patterns]
-- **[[Biological System]]**: [Connections to specific biological reports]
-- **[[Therapeutic Applications]]**: [Medical implications of discoveries]
+- **[Anatomical Resonance Map](MS00-Anatomical-Resonance-Map)**: [How findings relate to anatomical frequency patterns]
+- **[Biological System](Biological-System)**: [Connections to specific biological reports]
+- **[Therapeutic Applications](Therapeutic-Applications)**: [Medical implications of discoveries]
 
 ### 8.3 Chemistry Foundations
 
 **Molecular Basis**:
-- **[[Elemental Frequency Anchors]]**: [Connection to stellar-anchored chemistry]
-- **[[Molecular Assembly]]**: [Role in molecular formation processes]
-- **[[Enzymatic Processes]]**: [Impact on biochemical reactions]
+- **[Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors)**: [Connection to stellar-anchored chemistry]
+- **[Molecular Assembly](Molecular-Assembly)**: [Role in molecular formation processes]
+- **[Enzymatic Processes](Enzymatic-Processes)**: [Impact on biochemical reactions]
 
 ---
 
@@ -278,25 +278,25 @@ python reproduce_report_XX.py --seed=12345 --precision=1e-12
 ### 11.1 Core Theory Dependencies
 
 **Mathematical Foundation**:
-- **[[First-Principles Derivation]]** - Variational principle underlying this work
-- **[[Quantization via Resonance]]** - Boundary conditions and discrete spectra
-- **[[Spiral Dynamics]]** - Singularity avoidance mechanisms
+- **[First-Principles Derivation](03-First-Principles-Derivation)** - Variational principle underlying this work
+- **[Quantization via Resonance](05-Quantization-Resonance)** - Boundary conditions and discrete spectra
+- **[Spiral Dynamics](06-Spiral-Dynamics)** - Singularity avoidance mechanisms
 
 **Experimental Framework**:
-- **[[Testable Predictions]]** - How this work contributes to experimental validation
-- **[[Notation and Conventions]]** - Mathematical notation used throughout
+- **[Testable Predictions](07-Testable-Predictions)** - How this work contributes to experimental validation
+- **[Notation and Conventions](Notation-and-Conventions)** - Mathematical notation used throughout
 
 ### 11.2 Related Reports
 
 **Same Domain**:
-- **[[Previous Report in Series]]** - Direct predecessor in research line
-- **[[Parallel Investigation]]** - Complementary approach to same questions
-- **[[Follow-up Study]]** - Subsequent work building on these results
+- **[Previous Report in Series](Previous-Report-in-Series)** - Direct predecessor in research line
+- **[Parallel Investigation](Parallel-Investigation)** - Complementary approach to same questions
+- **[Follow-up Study](Follow-up-Study)** - Subsequent work building on these results
 
 **Cross-Domain**:
-- **[[Physics Connection]]** - How physics principles apply here
-- **[[Biology Application]]** - Biological systems manifestation
-- **[[Medical Relevance]]** - Therapeutic or clinical implications
+- **[Physics Connection](Physics-Connection)** - How physics principles apply here
+- **[Biology Application](Biology-Application)** - Biological systems manifestation
+- **[Medical Relevance](Medical-Relevance)** - Therapeutic or clinical implications
 
 ---
 
@@ -330,10 +330,10 @@ python reproduce_report_XX.py --seed=12345 --precision=1e-12
 ---
 
 **Navigation**:
-- **Index**: [[Reports Index]] - Return to full catalog
-- **Theory**: [[Kurtonian Master Equation]] - Core theoretical framework
-- **Methods**: [[First-Principles Derivation]] - Mathematical foundations
-- **Validation**: [[Testable Predictions]] - Experimental verification
+- **Index**: [Reports Index](Reports-Index) - Return to full catalog
+- **Theory**: [Kurtonian Master Equation](01-Kurtonian-Master-Equation) - Core theoretical framework
+- **Methods**: [First-Principles Derivation](03-First-Principles-Derivation) - Mathematical foundations
+- **Validation**: [Testable Predictions](07-Testable-Predictions) - Experimental verification
 
 **Tags**: #[domain] #[methodology] #[key-concepts] #[experimental-status]
 

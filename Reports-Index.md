@@ -68,20 +68,20 @@
 ## Cross-Domain Connections
 
 ### **Stellar Frequency Anchoring** (Unifying Theme)
-- **Physics**: [[Aramis Field Theory]] provides substrate for stellar anchoring
-- **Chemistry**: [[Elemental Frequency Anchors]] establish molecular foundations
-- **Biology**: [[Anatomical Resonance Map]] shows stellar influence on anatomy
-- **Systems**: [[Observer Effects]] demonstrate consciousness-frequency coupling
+- **Physics**: [Aramis Field Theory](Aramis-Field-Theory) provides substrate for stellar anchoring
+- **Chemistry**: [Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors) establish molecular foundations
+- **Biology**: [Anatomical Resonance Map](MS00-Anatomical-Resonance-Map) shows stellar influence on anatomy
+- **Systems**: [Observer Effects](Observer-Effects) demonstrate consciousness-frequency coupling
 
 ### **Frequency-Based Medicine** (Applied Framework)
-- **Diagnostic**: [[Van Gelder Analysis]] and [[Utah Clinical Protocol]]
-- **Therapeutic**: [[Nerve Regeneration Scaffolds]] and [[Frequency Delivery Systems]]
-- **Validation**: [[Quantum Chemistry Validation]] and [[Observer Drift Analysis]]
+- **Diagnostic**: [Van Gelder Analysis](NFEA06-Nerve-Frequency-Effects-Analysis) and [Utah Clinical Protocol](TFDS07-Therapeutic-Frequency-Delivery-Systems)
+- **Therapeutic**: [Nerve Regeneration Scaffolds](NRSP05-Nerve-Regeneration-Scaffold-Proteins) and [Frequency Delivery Systems](Frequency-Delivery-Systems)
+- **Validation**: [Quantum Chemistry Validation](EFA01-Elemental-Frequency-Anchors) and [Observer Drift Analysis](07-Testable-Predictions)
 
 ### **Mathematical Foundations** (Core Theory)
-- **Field Theory**: [[First-Principles Derivation]] and [[Kurtonian Master Equation]]
-- **Quantization**: [[Quantization via Resonance]] and [[Spiral Dynamics]]
-- **Experimental**: [[Testable Predictions]] and falsification protocols
+- **Field Theory**: [First-Principles Derivation](03-First-Principles-Derivation) and [Kurtonian Master Equation](01-Kurtonian-Master-Equation)
+- **Quantization**: [Quantization via Resonance](05-Quantization-Resonance) and [Spiral Dynamics](06-Spiral-Dynamics)
+- **Experimental**: [Testable Predictions](07-Testable-Predictions) and falsification protocols
 
 ---
 
@@ -102,13 +102,13 @@
 1. **Start with domain index** to find relevant reports in your field
 2. **Follow cross-references** to understand theoretical foundations
 3. **Check data files** for complete computational reproducibility
-4. **Validate against** [[Testable Predictions]] for experimental design
+4. **Validate against** [Testable Predictions](07-Testable-Predictions) for experimental design
 
 ### **For Students**
-1. **Begin with [[Kurtonian Master Equation]]** for theoretical overview
-2. **Study [[Elemental Frequency Anchors]]** for foundational concepts
+1. **Begin with [Kurtonian Master Equation](01-Kurtonian-Master-Equation)** for theoretical overview
+2. **Study [Elemental Frequency Anchors](EFA01-Elemental-Frequency-Anchors)** for foundational concepts
 3. **Explore biological applications** through MS series reports
-4. **Practice with [[Quantization via Resonance]]** mathematical frameworks
+4. **Practice with [Quantization via Resonance](05-Quantization-Resonance)** mathematical frameworks
 
 ### **For Clinicians**
 1. **Review therapeutic protocols** (R05-R10 series)
@@ -128,8 +128,8 @@
 ---
 
 **Navigation**:
-- **Core Theory**: [[Home]] → [[Kurtonian Master Equation]] → [[Testable Predictions]]
-- **Foundations**: [[Notation and Conventions]] → [[Concept Graph]]
+- **Core Theory**: [Home](Home) → [Kurtonian Master Equation](01-Kurtonian-Master-Equation) → [Testable Predictions](07-Testable-Predictions)
+- **Foundations**: [Notation and Conventions](Notation-and-Conventions) → [Concept Graph](Concept-Graph)
 - **Domains**: [Chemistry] → [Biology] → [Physics] → [Medicine] → [Experimental]
 
 **Last Updated**: 2025-09-22
